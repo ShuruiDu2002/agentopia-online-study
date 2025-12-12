@@ -1,0 +1,26 @@
+Q89,Q23,Q26,Q56,Q57,Q58,Q59,Q76,Q85,Q68,Q69,Q70,Q71,Q72,Q79_1,Q79_2,Q79_3,Q87_1,Q87_2,Q87_3,Q88_1,Q88_2,Q88_3,Q53
+Please input your name.,"In a classic house price prediction problem, which feature is usually the most important predictor of price?",What are three coordination strategies commonly used for large language model multi-agent systems?,What is the best method for mitigating hallucinations from the multi-agent system?,What is the difference between a voting strategy and a sequential strategy?,What is the worst method for mitigating hallucinations from the multi-agent system?,Why a multi-agent system perform worse compared to a single-agent system sometimes?,"In The Agentopia Times game, what does a ghost-like avatar represent?","In The Agentopia Times game, what does a ghost-like avatar represent?",What are three coordination strategies commonly used for large language model multi-agent systems?,What is the best method for mitigating hallucinations from the multi-agent system?,What is the difference between a voting strategy and a sequential strategy?,What is the worst method for mitigating hallucinations from the multi-agent system?,Why a multi-agent system perform worse compared to a single-agent system sometimes?,[Section1] Please rate how much you agree with the following statements about the game. - The game helped me understand AI hallucinations and their different types.,[Section1] Please rate how much you agree with the following statements about the game. - The game improved my understanding of how multiple agents collaborate.,[Section1] Please rate how much you agree with the following statements about the game. - The game increased my awareness of strategies to detect misleading AI outputs.,[Section2] Please rate how much you agree with the following statements about the game. - The newsroom metaphor helped me understand AI agent collaboration.,[Section2] Please rate how much you agree with the following statements about the game. - The scoring and feedback system was clear and helped me track my progress.,[Section2] Please rate how much you agree with the following statements about the game. - The difficulty levels and hallucination types made the game engaging and informative.,[Section3] Please rate how much you agree with the following statements about the game. - The game interface was intuitive and easy to navigate.,[Section3] Please rate how much you agree with the following statements about the game. - The game was enjoyable and engaging.,[Section3] Please rate how much you agree with the following statements about the game. - The game motivated me to complete tasks and try different strategies.,"[Section4] Do you have any other comments, suggestions, or feedback about your experience with The Agentopia Times?"
+"{""ImportId"":""QID90_TEXT""}","{""ImportId"":""QID24""}","{""ImportId"":""QID26""}","{""ImportId"":""QID57""}","{""ImportId"":""QID58""}","{""ImportId"":""QID59""}","{""ImportId"":""QID60""}","{""ImportId"":""QID77""}","{""ImportId"":""QID86""}","{""ImportId"":""QID68""}","{""ImportId"":""QID69""}","{""ImportId"":""QID70""}","{""ImportId"":""QID71""}","{""ImportId"":""QID72""}","{""ImportId"":""QID80_1""}","{""ImportId"":""QID80_2""}","{""ImportId"":""QID80_3""}","{""ImportId"":""QID88_1""}","{""ImportId"":""QID88_2""}","{""ImportId"":""QID88_3""}","{""ImportId"":""QID89_1""}","{""ImportId"":""QID89_2""}","{""ImportId"":""QID89_3""}","{""ImportId"":""QID53_TEXT""}"
+Participant 1,1,0,1,1,0,0,3,,1,1,1,1,0,4,3,6,3,4,3,5,3,5,It's very helpful.
+Participant 2,1,0,1,0,1,1,3,,1,1,1,1,1,8,8,6,8,5,6,6,8,8,"The generated results may be able to simplify the in-game reasoning process by using AI to extract key information.
+There's a lot of text for the gameplay, but the final report presentation is excellent for AI generation.
+The dialog box is somewhat similar to a Windows error message box.
+The dialog box does not support AI-generated markdown format.
+Looking forward to the DLC（level or a dataset）"
+Participant 3,1,0,1,1,1,1,3,,1,1,1,1,1,6,6,6,5,5,5,6,5,8,
+Participant 4,1,0,1,1,1,1,3,,1,1,1,1,1,8,8,8,8,8,8,8,8,8,I enjoyed experimenting with different strategies and seeing how they affected the outcomes. 
+Participant 5,1,0,0,0,0,0,3,,0,0,0,0,0,6,5,8,6,6,5,8,5,4,The gameplay can be more interesting.
+Participant 6,1,0,0,0,0,0,3,,0,0,0,1,1,8,6,5,5,6,5,6,5,5,
+Participant 7,1,1,0,1,0,0,3,,1,1,1,1,1,6,5,3,2,3,4,5,8,6,wanna play it again
+Participant 8,1,0,1,1,1,1,3,,0,1,1,1,1,6,6,6,6,6,6,6,6,6,
+Participant 9,1,0,0,0,0,1,3,,0,0,1,0,1,8,8,6,5,5,6,3,5,8,
+Participant 10,1,0,0,0,0,0,3,,1,1,1,1,1,6,6,6,8,6,6,6,6,6,
+Participant 11,1,1,1,0,1,1,3,,1,1,1,1,1,8,6,6,8,8,6,8,8,8,无
+Participant 12,1,0,0,0,0,0,3,,0,1,1,0,1,5,6,6,6,3,3,4,4,5,
+Participant 13,1,0,1,1,1,1,3,,1,1,1,1,1,3,6,2,4,4,4,3,4,5,The most problem is that the role of vote is too important. Also maybe it need more leading
+Participant 14,1,0,1,1,1,1,3,,1,1,1,1,1,6,6,6,6,6,6,8,8,8,
+Participant 15,1,0,1,0,1,1,3,,1,1,0,1,1,6,6,6,6,6,6,6,6,6,Need preview for the content of this form
+Participant 16,1,0,0,0,0,0,2,3,1,1,1,1,1,6,5,5,8,5,6,5,4,6,
+Participant 17,1,0,0,0,0,0,3,,1,1,1,1,1,6,5,6,6,8,8,6,8,6,Very good!
+Participant 18,1,0,0,0,0,0,3,,1,1,1,1,1,6,6,5,6,8,6,6,6,5,
+Participant 19,1,0,0,0,0,0,3,,1,1,1,1,1,6,6,6,6,8,5,8,6,5,
